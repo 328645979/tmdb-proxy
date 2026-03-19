@@ -9,6 +9,10 @@
     ],
     "rewrites": [
         {
+            "source": "/status",
+            "destination": "/public/index.html"
+        },
+        {
             "source": "/t/p/:path*",
             "destination": "https://image.tmdb.org/t/p/:path*"
         },

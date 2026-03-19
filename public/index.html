@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TMDB Proxy Service</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            max-width: 600px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+        .status {
+            display: inline-block;
+            background: #10b981;
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+        p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        .info {
+            background: #f3f4f6;
+            border-left: 4px solid #667eea;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+        .links {
+            margin-top: 30px;
+        }
+        .links a {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-right: 10px;
+            transition: background 0.3s;
+        }
+        .links a:hover {
+            background: #5568d3;
+        }
+        .endpoint {
+            font-family: 'Courier New', monospace;
+            background: #f9fafb;
+            padding: 3px 8px;
+            border-radius: 4px;
+            color: #667eea;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎬 TMDB Proxy Service</h1>
+        <span class="status">✓ Active</span>
+        
+        <p>This is a proxy service for The Movie Database (TMDB) API, hosted on Vercel.</p>
+        
+        <div class="info">
+            <p><strong>Purpose:</strong> This service proxies requests to <span class="endpoint">api.themoviedb.org</span> and <span class="endpoint">image.tmdb.org</span> to help users in regions where Vercel's default domain may have connectivity issues.</p>
+        </div>
+        
+        <p><strong>Usage:</strong> Replace the TMDB base URL with your custom domain in your API calls.</p>
+        
+        <div class="links">
+            <a href="https://github.com/imaliang/tmdb-proxy" target="_blank">GitHub Repository</a>
+            <a href="https://www.themoviedb.org/" target="_blank">TMDB Website</a>
+        </div>
+    </div>
+    
+    <script type="module">
+        import { inject } from 'https://cdn.jsdelivr.net/npm/@vercel/speed-insights@2.0.0/dist/index.js';
+        inject();
+    </script>
+</body>
+</html>
