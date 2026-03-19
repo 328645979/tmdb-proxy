@@ -1,19 +1,12 @@
 {
     "version": 2,
-    "redirects": [
-        {
-            "source": "/",
-            "destination": "https://github.com/imaliang/tmdb-proxy",
-            "permanent": true
-        }
-    ],
     "rewrites": [
         {
             "source": "/t/p/:path*",
             "destination": "https://image.tmdb.org/t/p/:path*"
         },
         {
-            "source": "/:path*",
+            "source": "/api/:path*",
             "destination": "/api/tmdb.js"
         }
     ]
